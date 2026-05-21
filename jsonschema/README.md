@@ -132,6 +132,90 @@ poetry install
 npm ci
 ```
 
+## Running Tests
+
+Run commands from the `jsonschema/` directory.
+
+### Quick Start
+
+```bash
+# Class fixture tests: examples/{Class}/good and examples/{Class}/bad
+poetry run python test_json_schema.py
+
+# Standalone integration examples auto-discovered from examples/standalone/*.json
+poetry run python test_standalone_examples.py
+```
+
+### Run Standalone Tests for a Subset
+
+```bash
+# Only one root type
+poetry run python test_standalone_examples.py --root-type Catalog
+
+# Only one file by basename or examples-relative path
+poetry run python test_standalone_examples.py --file onemap_dcat3us.json
+poetry run python test_standalone_examples.py --file standalone/onemap_dcat3us.json
+
+# Force a schema for selected files
+poetry run python test_standalone_examples.py --schema-id https://resources.data.gov/dcat-us/3.0.0/definitions/catalog
+```
+
+### Recommended Validation Sequence
+
+```bash
+poetry run python test_json_schema.py
+poetry run python test_standalone_examples.py
+poetry run python check_undefined_fields.py
+poetry run python check_example_coverage.py
+```
+
+Each script exits with status `0` on success and non-zero on failure, so they are CI-friendly.
+
+### Troubleshooting Common Test Failures
+
+1. `test_json_schema.py` reports `expected bad, but validation passed`
+
+    Meaning: A file under `examples/{Class}/bad/` is no longer invalid under current schema constraints.
+
+    What to check:
+    - Confirm the bad example still violates a required rule (required field, type, enum, pattern).
+    - Confirm the target schema did not change to allow that value.
+    - Update the bad example so it intentionally fails for a stable reason.
+
+2. `test_standalone_examples.py` reports `expected good, but validation failed`
+
+    Meaning: A standalone example in `examples/standalone/*.json` does not conform to the resolved root schema.
+
+    What to check:
+    - Confirm the example has a valid root `@type` (or pass `--root-type` / `--schema-id`).
+    - Confirm field shapes match schema expectations (for example, string vs object, array vs single object).
+    - Re-run with `--file <name>` to focus on one entry.
+
+3. `test_standalone_examples.py` reports `unsupported root_type` or `schema not found`
+
+    Meaning: The CLI `--root-type` alias is unrecognized or the schema id is invalid.
+
+    What to check:
+    - Use one of the supported aliases: `Catalog`, `Dataset`, `DataService`, `Distribution`, `CatalogRecord`.
+    - If using `schema_id`, verify it matches a `$id` from `definitions/*.json`.
+
+4. `test_standalone_examples.py` reports `file not found`
+
+    Meaning: `--file` does not match a file in `jsonschema/examples/standalone/`.
+
+    What to check:
+    - Use a filename in `examples/standalone/`.
+    - Confirm filename spelling and extension exactly.
+
+5. `Import ... could not be resolved` in editor diagnostics
+
+    Meaning: The editor is not using the Poetry environment, even if script execution works in terminal.
+
+    What to check:
+    - Run `poetry install`.
+    - Ensure VS Code is using the Poetry virtual environment interpreter.
+    - Verify commands via `poetry run python ...`.
+
 ## Available Scripts
 
 All repository scripts are listed below with a brief summary and usage.
@@ -143,6 +227,32 @@ Summary: Validates all `examples/{Class}/good` (must pass) and `examples/{Class}
 ```bash
 poetry run python test_json_schema.py
 ```
+
+### test_standalone_examples.py
+
+Summary: Validates standalone integration examples by auto-discovering `examples/standalone/*.json` files and resolving root schemas from each file's `@type` (or CLI overrides). Supports multiple root types and optional scoped runs.
+
+```bash
+# Validate all standalone entries from the default manifest
+poetry run python test_standalone_examples.py
+
+# Validate only entries for one root type
+poetry run python test_standalone_examples.py --root-type Catalog
+
+# Validate one manifest entry by file value
+poetry run python test_standalone_examples.py --file onemap_dcat3us.json
+
+# Override schema resolution for selected files
+poetry run python test_standalone_examples.py --schema-id https://resources.data.gov/dcat-us/3.0.0/definitions/catalog
+```
+
+Supported `root_type` aliases:
+
+- `Catalog`
+- `Dataset`
+- `DataService`
+- `Distribution`
+- `CatalogRecord`
 
 ### generate_schema_docs.py
 

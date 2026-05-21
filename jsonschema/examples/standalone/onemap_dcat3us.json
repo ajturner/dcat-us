@@ -1,0 +1,401 @@
+{
+  "@context": "https://resources.data.gov/standards/catalog/dcat-us-3/",
+  "@type": "Catalog",
+  "conformsTo": {
+    "@type": "Standard",
+    "identifier": "https://resources.data.gov/resources/dcat-us3/",
+    "title": "DCAT-US v3.0"
+  },
+  "describedBy": "https://github.com/GSA/dcat-us/blob/main/jsonschema/definitions/Catalog.json",
+  "title": "National SDI",
+  "description": "Authoritative federal geospatial information products published by Esri and partner organizations through the National Spatial Data Infrastructure Hub.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Esri"
+  },
+  "homepage": {
+    "@type": "Document",
+    "accessURL": "https://national-sdi.hub.arcgis.com",
+    "title": "National SDI Hub"
+  },
+  "language": ["en"],
+  "issued": "2023-01-15",
+  "modified": "2026-02-13",
+  "spatial": [
+    {
+      "@type": "Location",
+      "prefLabel": "United States"
+    }
+  ],
+  "themeTaxonomy": [
+    {
+      "@type": "ConceptScheme",
+      "title": "ISO 19115 Topic Categories",
+      "identifier": "https://id.loc.gov/vocabulary/iso639-1"
+    }
+  ],
+  "dataset": [
+    {
+      "@type": "Dataset",
+      "@id": "https://national-sdi.hub.arcgis.com/apps/esri::percent-one-person-households-in-the-u-s-2020-census",
+      "identifier": "https://www.arcgis.com/home/item.html?id=fd1aedb3e87f4e36b1cbef2ee3b107d7",
+      "title": "Percent One-person Households in the U.S. (2020 Census)",
+      "description": "This app's colors indicate where one-person households are more commonly found. Data is from the U.S. Census Bureau's 2020 Census Demographic and Housing Characteristics. The map's layers contain information about detailed household characteristics for Nation, State, County, Census Tract, Block Group in the United States and Puerto Rico.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Esri"
+      },
+      "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "esri_demographics",
+        "hasEmail": "mailto:contact@esri.com"
+      },
+      "landingPage": {
+        "@type": "Document",
+        "@id": "https://national-sdi.hub.arcgis.com/apps/esri::percent-one-person-households-in-the-u-s-2020-census",
+        "title": "Percent One-person Households in the U.S. (2020 Census)"
+      },
+      "issued": "2023-07-31",
+      "modified": "2026-02-13",
+      "accrualPeriodicity": "asNeeded",
+      "language": ["en"],
+      "accessRights": "public",
+      "license": "https://goto.arcgis.com/termsofuse/viewsummary",
+      "rights": [
+        "This work is licensed under the Esri Master License Agreement."
+      ],
+      "theme": ["geospatial"],
+      "keyword": [
+        "Demographics",
+        "Census",
+        "Census Bureau",
+        "United States",
+        "U.S.",
+        "Households",
+        "Household Family Type",
+        "Multigenerational Households",
+        "Household Size",
+        "Relationship",
+        "Nation",
+        "State",
+        "County",
+        "Census Tract",
+        "Block Group",
+        "DHC"
+      ],
+      "spatial": {
+        "@type": "Location",
+        "bbox": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-166.0, 17.9985],
+              [-65.5,  17.9985],
+              [-65.5,  68.0509],
+              [-166.0, 68.0509],
+              [-166.0, 17.9985]
+            ]
+          ]
+        }
+      },
+      "image": "https://www.arcgis.com/sharing/rest/content/items/fd1aedb3e87f4e36b1cbef2ee3b107d7/info/thumbnail/ago_downloaded.png",
+      "distribution": [
+        {
+          "@type": "Distribution",
+          "title": "ArcGIS Hub Dataset",
+          "description": "The ArcGIS Hub landing page for this dataset, with embedded preview and download options.",
+          "accessURL": "https://national-sdi.hub.arcgis.com/apps/esri::percent-one-person-households-in-the-u-s-2020-census",
+          "mediaType": "text/html",
+          "format": "HTML",
+          "license": "https://goto.arcgis.com/termsofuse/viewsummary"
+        },
+        {
+          "@type": "Distribution",
+          "title": "Instant App",
+          "description": "An interactive web application built with the ArcGIS Instant Apps framework.",
+          "accessURL": "https://esri.maps.arcgis.com/apps/instant/insets/index.html?appid=fd1aedb3e87f4e36b1cbef2ee3b107d7",
+          "mediaType": "text/html",
+          "format": "HTML"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://national-sdi.hub.arcgis.com/apps/esri::percent-of-population-living-alone-in-the-u-s-core-based-statistical-areas-2020-census",
+      "identifier": "https://www.arcgis.com/home/item.html?id=2df505bb00ef4d8196bd2104e5d8fe74",
+      "title": "Percent of Population Living Alone in the U.S. Core Based Statistical Areas (2020 Census)",
+      "description": "This app's colors show the percent of population living alone in each Core Based Statistical Area. Areas in green are higher than average, areas in blue are lower than average. Data is from the U.S. Census Bureau's 2020 Census Demographic and Housing Characteristics.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Esri"
+      },
+      "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "esri_demographics",
+        "hasEmail": "mailto:contact@esri.com"
+      },
+      "landingPage": {
+        "@type": "Document",
+        "@id": "https://national-sdi.hub.arcgis.com/apps/esri::percent-of-population-living-alone-in-the-u-s-core-based-statistical-areas-2020-census",
+        "title": "Percent of Population Living Alone in the U.S. Core Based Statistical Areas (2020 Census)"
+      },
+      "issued": "2023-06-09",
+      "modified": "2026-02-13",
+      "accrualPeriodicity": "asNeeded",
+      "language": ["en"],
+      "accessRights": "public",
+      "license": "https://goto.arcgis.com/termsofuse/viewsummary",
+      "rights": [
+        "This work is licensed under the Esri Master License Agreement."
+      ],
+      "theme": ["geospatial"],
+      "keyword": [
+        "Demographics",
+        "Census",
+        "Census Bureau",
+        "United States",
+        "U.S.",
+        "Total Population",
+        "Nation",
+        "State",
+        "County",
+        "Census Tract",
+        "Block Group",
+        "predominance",
+        "DHC"
+      ],
+      "spatial": {
+        "@type": "Location",
+        "bbox": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-166.0, 17.9985],
+              [-65.5,  17.9985],
+              [-65.5,  68.0509],
+              [-166.0, 68.0509],
+              [-166.0, 17.9985]
+            ]
+          ]
+        }
+      },
+      "distribution": [
+        {
+          "@type": "Distribution",
+          "title": "ArcGIS Hub Dataset",
+          "description": "The ArcGIS Hub landing page for this dataset, with embedded preview and download options.",
+          "accessURL": "https://national-sdi.hub.arcgis.com/apps/esri::percent-of-population-living-alone-in-the-u-s-core-based-statistical-areas-2020-census",
+          "mediaType": "text/html",
+          "format": "HTML"
+        },
+        {
+          "@type": "Distribution",
+          "title": "Instant App",
+          "accessURL": "https://esri.maps.arcgis.com/apps/instant/insets/index.html?appid=2df505bb00ef4d8196bd2104e5d8fe74",
+          "mediaType": "text/html",
+          "format": "HTML"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://national-sdi.hub.arcgis.com/apps/esri::percent-of-households-with-children-in-u-s-metro-areas-2020-census",
+      "identifier": "https://www.arcgis.com/home/item.html?id=c3d47fc3468142a990648fc03b6c357e",
+      "title": "Percent of Households with Children in U.S. Metro Areas (2020 Census)",
+      "description": "This app's colors indicate where households with children are more commonly found in metro areas. Data is from the U.S. Census Bureau's 2020 Census Demographic and Housing Characteristics. The map's layers contain information about detailed household characteristics for Nation, Combined Statistical Area, Core Based Statistical Area, Metropolitan Division in the United States and Puerto Rico.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Esri"
+      },
+      "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "esri_demographics",
+        "hasEmail": "mailto:contact@esri.com"
+      },
+      "landingPage": {
+        "@type": "Document",
+        "@id": "https://national-sdi.hub.arcgis.com/apps/esri::percent-of-households-with-children-in-u-s-metro-areas-2020-census",
+        "title": "Percent of Households with Children in U.S. Metro Areas (2020 Census)"
+      },
+      "issued": "2023-07-31",
+      "modified": "2026-02-13",
+      "accrualPeriodicity": "asNeeded",
+      "language": ["en"],
+      "accessRights": "public",
+      "license": "https://goto.arcgis.com/termsofuse/viewsummary",
+      "rights": [
+        "This work is licensed under the Esri Master License Agreement."
+      ],
+      "theme": ["geospatial"],
+      "keyword": [
+        "Demographics",
+        "Census",
+        "Census Bureau",
+        "United States",
+        "U.S.",
+        "Households",
+        "Household Family Type",
+        "Multigenerational Households",
+        "Household Size",
+        "Nation",
+        "Combined Statistical Area",
+        "Core Based Statistical Area",
+        "Metropolitan Division",
+        "DHC"
+      ],
+      "spatial": {
+        "@type": "Location",
+        "bbox": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-166.0, 17.9985],
+              [-65.5,  17.9985],
+              [-65.5,  68.0509],
+              [-166.0, 68.0509],
+              [-166.0, 17.9985]
+            ]
+          ]
+        }
+      },
+      "distribution": [
+        {
+          "@type": "Distribution",
+          "title": "ArcGIS Hub Dataset",
+          "accessURL": "https://national-sdi.hub.arcgis.com/apps/esri::percent-of-households-with-children-in-u-s-metro-areas-2020-census",
+          "mediaType": "text/html",
+          "format": "HTML"
+        },
+        {
+          "@type": "Distribution",
+          "title": "Instant App",
+          "accessURL": "https://esri.maps.arcgis.com/apps/instant/insets/index.html?appid=c3d47fc3468142a990648fc03b6c357e",
+          "mediaType": "text/html",
+          "format": "HTML"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://national-sdi.hub.arcgis.com/datasets/example::usa-states-feature-service",
+      "identifier": "https://www.arcgis.com/home/item.html?id=99fd67933e754a1181cc755146be21ca",
+      "title": "USA States — Feature Service Example",
+      "description": "Example of a feature-service-backed dataset that exposes downloadable distributions. Demonstrates DataService distribution + downloadable formats (CSV, GeoJSON, Shapefile, KML).",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Esri"
+      },
+      "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "esri_publisher",
+        "hasEmail": "mailto:contact@esri.com"
+      },
+      "landingPage": {
+        "@type": "Document",
+        "@id": "https://national-sdi.hub.arcgis.com/datasets/example::usa-states-feature-service",
+        "title": "USA States — Feature Service Example"
+      },
+      "issued": "2024-01-10",
+      "modified": "2026-02-13",
+      "accrualPeriodicity": "annually",
+      "language": ["en"],
+      "accessRights": "public",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "theme": ["geospatial", "boundaries"],
+      "keyword": ["USA", "states", "boundaries", "administrative"],
+      "spatial": {
+        "@type": "Location",
+        "bbox": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-179.15, 17.91],
+              [-66.95,  17.91],
+              [-66.95,  71.39],
+              [-179.15, 71.39],
+              [-179.15, 17.91]
+            ]
+          ]
+        }
+      },
+      "temporal": [
+        {
+          "@type": "PeriodOfTime",
+          "startDate": "2020-04-01",
+          "endDate": "2020-04-01"
+        }
+      ],
+      "qualifiedRelation": [
+        {
+          "@type": "Relationship",
+          "hadRole": "isPartOf",
+          "relation": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/USA_States/FeatureServer"
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "Distribution",
+          "title": "ArcGIS Hub Dataset",
+          "description": "The ArcGIS Hub landing page for this dataset, with embedded preview and download options.",
+          "accessURL": "https://national-sdi.hub.arcgis.com/datasets/example::usa-states-feature-service",
+          "mediaType": "text/html",
+          "format": "HTML",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "@type": "Distribution",
+          "title": "ArcGIS Data Layer",
+          "description": "A data layer is used to access and display data in a map or scene.",
+          "accessURL": "https://www.arcgis.com/home/item.html?id=99fd67933e754a1181cc755146be21ca",
+          "mediaType": "text/html",
+          "format": "HTML"
+        },
+        {
+          "@type": "DataService",
+          "title": "ArcGIS REST service",
+          "description": "ArcGIS REST service endpoint conforming to the GeoServices REST specification.",
+          "endpointURL": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/USA_States/FeatureServer/0",
+          "conformsTo": [
+            {
+              "@type": "Standard",
+              "identifier": "https://www.ogc.org/standards/geoservices",
+              "title": "GeoServices REST"
+            }
+          ]
+        },
+        {
+          "@type": "Distribution",
+          "title": "CSV",
+          "description": "Comma-separated values",
+          "accessURL": "https://national-sdi.hub.arcgis.com/datasets/example::usa-states-feature-service.csv",
+          "mediaType": "text/csv",
+          "format": "CSV"
+        },
+        {
+          "@type": "Distribution",
+          "title": "GeoJSON",
+          "description": "GeoJSON feature collection",
+          "accessURL": "https://national-sdi.hub.arcgis.com/datasets/example::usa-states-feature-service.geojson",
+          "mediaType": "application/geo+json",
+          "format": "GeoJSON"
+        },
+        {
+          "@type": "Distribution",
+          "title": "Shapefile",
+          "description": "ESRI Shapefile (zipped)",
+          "accessURL": "https://national-sdi.hub.arcgis.com/datasets/example::usa-states-feature-service.zip",
+          "mediaType": "application/zip",
+          "format": "Shapefile"
+        },
+        {
+          "@type": "Distribution",
+          "title": "KML",
+          "description": "Keyhole Markup Language",
+          "accessURL": "https://national-sdi.hub.arcgis.com/datasets/example::usa-states-feature-service.kml",
+          "mediaType": "application/vnd.google-earth.kml+xml",
+          "format": "KML"
+        }
+      ]
+    }
+  ]
+}
