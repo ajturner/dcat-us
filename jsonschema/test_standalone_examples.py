@@ -29,7 +29,17 @@ ROOT_SCHEMA_ALIASES = {
 
 def normalize_root_type(value: str) -> str:
     """Normalize root type text for alias matching."""
-    return "".join(ch for ch in value.lower() if ch.isalnum())
+    text = value.strip()
+
+    # Accept compact IRIs (for example dcat:Catalog) by using the local name.
+    if ":" in text and not text.startswith("http"):
+        text = text.rsplit(":", 1)[-1]
+
+    # Accept full IRIs by using the final path/hash segment.
+    if "/" in text or "#" in text:
+        text = text.rsplit("#", 1)[-1].rsplit("/", 1)[-1]
+
+    return "".join(ch for ch in text.lower() if ch.isalnum())
 
 
 def resolve_schema_id_from_root_type(root_type: str) -> str:
